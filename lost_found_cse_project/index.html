@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Lost & Found</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html">🔎 Campus<span>Find</span></a>
+<nav><a href="#items">Browse Items</a><a href="report.html">Report Item</a><a href="admin.html">Admin</a></nav></header>
+<main>
+<section class="hero"><div><p class="eyebrow">CAMPUS COMMUNITY PROJECT</p><p><h1>SEACET </h1></p><p><h1>(CSE Department)</h1></p><h1>Lost something?<br><span>Let's find it.</span></h1>
+<p class="lead">A simple place for students and staff to report lost belongings, share found items, and reconnect people with what matters.</p>
+<a class="btn" href="report.html">Report an Item</a></div><div class="hero-art">🎒<div>📱 &nbsp; 🔑 &nbsp; 📚</div></div></section>
+<section class="stats"><div><strong id="totalCount">0</strong><span>Total reports</span></div><div><strong id="lostCount">0</strong><span>Lost items</span></div><div><strong id="foundCount">0</strong><span>Found items</span></div></section>
+<section id="items" class="section"><div class="section-head"><div><p class="eyebrow">COMMUNITY BOARD</p><h2>Recently reported items</h2></div>
+<input id="searchBox" type="search" placeholder="Search item, location or category..."></div>
+<div class="filters"><button class="filter active" data-filter="All">All</button><button class="filter" data-filter="Lost">Lost</button><button class="filter" data-filter="Found">Found</button></div>
+<div id="itemsGrid" class="grid"></div><p id="emptyState" class="empty" hidden>No items found. Try another search or report an item.</p></section>
+</main><footer>CampusFind · CSE Community Project · Demonstration website</footer>
+<script src="app.js"></script></body></html>

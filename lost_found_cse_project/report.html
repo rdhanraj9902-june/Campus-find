@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Report an Item | CampusFind</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="topbar"><a class="brand" href="index.html">🔎 Campus<span>Find</span></a><nav><a href="index.html">Home</a><a href="admin.html">Admin</a></nav></header>
+<main class="form-wrap"><p class="eyebrow">HELP THE CAMPUS COMMUNITY</p><h1>Report an item</h1><p class="lead">Add the details below. Please do not publish sensitive personal information.</p>
+<form id="reportForm" class="panel">
+<label>Report type<select name="type" required><option value="Lost">I lost an item</option><option value="Found">I found an item</option></select></label>
+<label>Item name<input name="name" required maxlength="60" placeholder="e.g. Black water bottle"></label>
+<label>Category<select name="category" required><option>Electronics</option><option>Books & Notes</option><option>Accessories</option><option>Identity cards</option><option>Keys</option><option>Other</option></select></label>
+<div class="two"><label>Date<input name="date" type="date" required></label><label>Location<input name="location" required maxlength="80" placeholder="e.g. CSE Block, Lab 2"></label></div>
+<label>Description<textarea name="description" rows="4" maxlength="400" placeholder="Colour, brand, identifying details..."></textarea></label>
+<label>Your name<input name="contactName" required maxlength="60"></label><label>Contact email<input name="email" type="email" required></label>
+<label>Image (optional)<input name="image" type="file" accept="image/*"></label><p class="hint">Demo note: images are stored in this browser. Use small images for best results.</p>
+<label for="proofImage">Upload Belonging Proof Image (Admin Only)</label>
+<input
+    type="file"
+    id="proofImage"
+    name="proofImage"
+    accept="image/*"
+>
+<p class="form-hint">
+    This image will be displayed in the admin dashboard only.
+</p>
+<button class="btn" type="submit">Submit Report</button><p id="formMessage" role="status"></p></form></main><footer>CampusFind · CSE Community Project</footer><script src="app.js"></script></body></html>
